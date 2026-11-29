@@ -56,7 +56,7 @@ jobs:
       - name: Build LLMUsageChecker.exe (Node single executable)
         shell: pwsh
         run: |
-           $ErrorActionPreference = 'Stop'
+          $ErrorActionPreference = 'Stop'
           New-Item -ItemType Directory -Force build, stage | Out-Null
           # server.js locates public/ through __dirname, so point it at the exe folder.
           npx --yes esbuild@0.24.0 launch.js --bundle --platform=node --format=cjs `
