@@ -1,6 +1,6 @@
 id = "LLMUsageChecker"
 name = "LLMUsageChecker"
-version = "1.0.1"
+version = "1.0.2"
 main_exe = "LLMUsageChecker.exe"
 icon = "assets/icon.png"
 accent = "#a3e635"
